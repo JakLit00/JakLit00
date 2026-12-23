@@ -1,11 +1,25 @@
-- 👋 Hi, I’m @JakLit00
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me:
-- LinkedIn: https://www.linkedin.com/in/jakub-litwin-9191391b3/
+# Hi, I'm Jakub Litwin
 
-<!---
-JakLit00/JakLit00 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Data professional with over 3 years of commercial experience in data analytics, ETL, data warehousing and business intelligence, with a focus on data engineering.
+
+## Featured Projects
+
+| Project | Key technologies |
+|---|---|
+| [Maritime Traffic Lakehouse](https://github.com/JakLit00/maritime-traffic-lakehouse) | Microsoft Fabric, PySpark, Delta Lake, Power BI |
+| [Real-Time Creator Intelligence Platform](https://github.com/JakLit00/realtime-creator-intelligence-platform) | Kafka, Spark Structured Streaming, MongoDB, Ollama |
+| [Wholesale Procurement Intelligence Pipeline](https://github.com/JakLit00/wholesale-procurement-intelligence) | AWS, Airflow, Snowflake, dbt |
+| [Tender Intelligence Pipeline](https://github.com/JakLit00/tender-intelligence-pipeline) | Python, PostgreSQL, dbt |
+| [Partner Catalog Ingestion](https://github.com/JakLit00/partner-catalog-ingestion) | Python, PostgreSQL, REST API, Docker |
+
+## Technical Focus
+
+- Batch and real-time data processing
+- ETL/ELT pipelines and orchestration
+- Cloud data platforms and lakehouse architecture
+- Data modeling, quality and automated testing
+- Business intelligence and analytics
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jakublitwin/)
